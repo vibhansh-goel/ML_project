@@ -26,6 +26,9 @@ I declare that all experimental results, metrics, and figures reported in the ac
 The multi-channel Polysomnography (PSG) dataset used in this study is **unpublished private laboratory data** restricted under institutional ethics approval and cannot be publicly redistributed. Accordingly, no raw or preprocessed data files are stored in this repository. The complete preprocessing pipeline (0.3–30 Hz bandpass filtering, 30-second epoching at 100 Hz, and epoch-wise z-score normalization) and trained model weights are provided so the workflow can be reproduced on any compatible 5-stage (`W`, `N1`, `N2`, `N3`, `REM`) PSG dataset such as Sleep-EDF.
 
 ## Commit History (Hashes & Timestamps)
-*(Before final submission, run `git log --pretty=format:"- \`%h\` | %ad | %s" --date=iso` and replace the placeholder lines below.)*
+- \c2e6161\ | 2026-11-27 06:11:38 +0530 | docs: add reproducibility declaration
+- \722f884\ | 2026-11-27 06:10:57 +0530 | feat: add trained model checkpoints
+- \c031cc4\ | 2026-11-27 06:10:04 +0530 | feat: add Colab notebook with preprocessing, baseline, and DANN+SupCon model
+- \07ba8b0\ | 2026-11-27 06:09:14 +0530 | chore: initialize repository with README and requirements
 
 - `<commit
